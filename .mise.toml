@@ -18,7 +18,7 @@ actionlint = "1.7.12"
 # actionlint runs shellcheck on every `run:` script in the workflows when it's
 # on PATH, and silently skips them when it isn't. The action's own script is
 # checked by the action-lint task.
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 # Pulls the action's bash script out of action.yaml for shellcheck.
 yq = "4.54.3"
 
