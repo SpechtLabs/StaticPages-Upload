@@ -20,7 +20,7 @@ actionlint = "1.7.12"
 # checked by the action-lint task.
 shellcheck = "0.12.0"
 # Pulls the action's bash script out of action.yaml for shellcheck.
-yq = "4.54.3"
+yq = "4.55.1"
 
 # Runs the mock Static Pages server the CI workflow tests the action against.
 node = "24.24.0"
