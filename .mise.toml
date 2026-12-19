@@ -26,7 +26,7 @@ yq = "4.55.1"
 node = "24.24.0"
 
 # Runs the release-please commit message check in .github/commit-lint.
-bun = "1.4.5"
+bun = "1.5.0"
 
 # Pins GitHub Actions to commit SHAs (see the update-gha task)
 pinact = "5.0.2"
